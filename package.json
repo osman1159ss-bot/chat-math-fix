@@ -2,6 +2,7 @@
   "name": "chat-math-fix",
   "version": "1.0.0",
   "description": "Convert LaTeX from AI chats for GitHub and Obsidian",
+  "license": "MIT",
   "main": "mathfix.js",
   "bin": {
     "chat-math-fix": "mathfix.js"

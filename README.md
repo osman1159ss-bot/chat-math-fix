@@ -45,3 +45,7 @@ Public reports of this problem:
 npm install
 npm test
 ```
+
+## License
+
+[MIT](LICENSE)
