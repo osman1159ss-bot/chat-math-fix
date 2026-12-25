@@ -1,0 +1,22 @@
+{
+  "name": "chat-math-fix",
+  "version": "1.0.0",
+  "description": "Convert LaTeX from AI chats for GitHub and Obsidian",
+  "main": "mathfix.js",
+  "bin": {
+    "chat-math-fix": "mathfix.js"
+  },
+  "files": [
+    "mathfix.js"
+  ],
+  "scripts": {
+    "test": "node --test mathfix.test.js"
+  },
+  "homepage": "https://osman1159ss-bot.github.io/math/",
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "katex": "^0.16.0"
+  }
+}
